@@ -1,0 +1,445 @@
+[
+    {
+      "model": "base.product",
+      "pk": 1,
+      "fields": {
+        "product_name": "Catalyst 9200 Series Switch",
+        "product_price": 19999.99,
+        "brand": "Cisco",
+        "description": "Cisco - Access Switch device for enterprise networks.",
+        "countInStock": 34,
+        "Image": "product_Images/1.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 2,
+      "fields": {
+        "product_name": "Catalyst 9300 Series Switch",
+        "product_price": 18566.99,
+        "brand": "Cisco",
+        "description": "Cisco - Access Switch device for enterprise networks.",
+        "countInStock": 90,
+        "Image": "product_Images/2.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 3,
+      "fields": {
+        "product_name": "Catalyst 9500 Series Switch",
+        "product_price": 9999.99,
+        "brand": "Cisco",
+        "description": "Cisco - Core Switch device for enterprise networks.",
+        "countInStock": 65,
+        "Image": "product_Images/3.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 4,
+      "fields": {
+        "product_name": "Catalyst 9400 Series Switch",
+        "product_price": 20500.08,
+        "brand": "Cisco",
+        "description": "Cisco - Modular Access Switch device for enterprise networks.",
+        "countInStock": 22,
+        "Image": "product_Images/4.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 5,
+      "fields": {
+        "product_name": "Nexus 9300 Series Switch",
+        "product_price": 15717.91,
+        "brand": "Cisco",
+        "description": "Cisco - Data Center Switch device for enterprise networks.",
+        "countInStock": 10,
+        "Image": "product_Images/5.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 6,
+      "fields": {
+        "product_name": "ISR 1100 Series Router",
+        "product_price": 21946.02,
+        "brand": "Cisco",
+        "description": "Cisco - Branch Router device for enterprise networks.",
+        "countInStock": 54,
+        "Image": "product_Images/6.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 7,
+      "fields": {
+        "product_name": "ISR 4000 Series Router",
+        "product_price": 10373.53,
+        "brand": "Cisco",
+        "description": "Cisco - Branch Router device for enterprise networks.",
+        "countInStock": 21,
+        "Image": "product_Images/7.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 8,
+      "fields": {
+        "product_name": "ASR 1000 Series Router",
+        "product_price": 19024.77,
+        "brand": "Cisco",
+        "description": "Cisco - Aggregation Router device for enterprise networks.",
+        "countInStock": 81,
+        "Image": "product_Images/8.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 9,
+      "fields": {
+        "product_name": "ASA 5506-X Firewall",
+        "product_price": 7346.85,
+        "brand": "Cisco",
+        "description": "Cisco - Next-Gen Firewall device for enterprise networks.",
+        "countInStock": 47,
+        "Image": "product_Images/9.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 10,
+      "fields": {
+        "product_name": "Firepower 1010 NGFW",
+        "product_price": 24432.75,
+        "brand": "Cisco",
+        "description": "Cisco - Next-Gen Firewall device for enterprise networks.",
+        "countInStock": 47,
+        "Image": "product_Images/10.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 11,
+      "fields": {
+        "product_name": "MX64 Security Appliance",
+        "product_price": 6043.26,
+        "brand": "Cisco Meraki",
+        "description": "Cisco Meraki - SD-WAN & Security device for enterprise networks.",
+        "countInStock": 73,
+        "Image": "product_Images/11.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 12,
+      "fields": {
+        "product_name": "MX84 Security Appliance",
+        "product_price": 5097.57,
+        "brand": "Cisco Meraki",
+        "description": "Cisco Meraki - SD-WAN & Security device for enterprise networks.",
+        "countInStock": 36,
+        "Image": "product_Images/12.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 13,
+      "fields": {
+        "product_name": "MX250 Security Appliance",
+        "product_price": 24190.52,
+        "brand": "Cisco Meraki",
+        "description": "Cisco Meraki - SD-WAN & Security device for enterprise networks.",
+        "countInStock": 67,
+        "Image": "product_Images/13.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 14,
+      "fields": {
+        "product_name": "MR33 Access Point",
+        "product_price": 15743.11,
+        "brand": "Cisco Meraki",
+        "description": "Cisco Meraki - Wireless AP device for enterprise networks.",
+        "countInStock": 39,
+        "Image": "product_Images/14.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 15,
+      "fields": {
+        "product_name": "MR56 Access Point",
+        "product_price": 18063.25,
+        "brand": "Cisco Meraki",
+        "description": "Cisco Meraki - Wireless AP device for enterprise networks.",
+        "countInStock": 32,
+        "Image": "product_Images/15.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 16,
+      "fields": {
+        "product_name": "FortiGate 60E Firewall",
+        "product_price": 1560.62,
+        "brand": "Fortinet",
+        "description": "Fortinet - Next-Gen Firewall device for enterprise networks.",
+        "countInStock": 55,
+        "Image": "product_Images/16.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 17,
+      "fields": {
+        "product_name": "FortiGate 100F Firewall",
+        "product_price": 12355.97,
+        "brand": "Fortinet",
+        "description": "Fortinet - Next-Gen Firewall device for enterprise networks.",
+        "countInStock": 49,
+        "Image": "product_Images/17.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 18,
+      "fields": {
+        "product_name": "FortiGate 200F Firewall",
+        "product_price": 17601.53,
+        "brand": "Fortinet",
+        "description": "Fortinet - High-Performance NGFW device for enterprise networks.",
+        "countInStock": 45,
+        "Image": "product_Images/18.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 19,
+      "fields": {
+        "product_name": "PA-220 Firewall",
+        "product_price": 17521.41,
+        "brand": "Palo Alto Networks",
+        "description": "Palo Alto Networks - Next-Gen Firewall device for enterprise networks.",
+        "countInStock": 17,
+        "Image": "product_Images/19.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 20,
+      "fields": {
+        "product_name": "PA-820 Firewall",
+        "product_price": 12573.32,
+        "brand": "Palo Alto Networks",
+        "description": "Palo Alto Networks - Next-Gen Firewall device for enterprise networks.",
+        "countInStock": 29,
+        "Image": "product_Images/20.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 21,
+      "fields": {
+        "product_name": "PA-3220 Firewall",
+        "product_price": 14768.29,
+        "brand": "Palo Alto Networks",
+        "description": "Palo Alto Networks - Mid-Range NGFW device for enterprise networks.",
+        "countInStock": 92,
+        "Image": "product_Images/21.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 22,
+      "fields": {
+        "product_name": "PA-5280 Firewall",
+        "product_price": 9858.02,
+        "brand": "Palo Alto Networks",
+        "description": "Palo Alto Networks - High-Performance NGFW device for enterprise networks.",
+        "countInStock": 53,
+        "Image": "product_Images/22.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 23,
+      "fields": {
+        "product_name": "1600 Next Generation Firewall",
+        "product_price": 5500.96,
+        "brand": "Check Point",
+        "description": "Check Point - Firewall device for enterprise networks.",
+        "countInStock": 24,
+        "Image": "product_Images/23.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 24,
+      "fields": {
+        "product_name": "7000 Next Generation Firewall",
+        "product_price": 2324.72,
+        "brand": "Check Point",
+        "description": "Check Point - High-End Firewall device for enterprise networks.",
+        "countInStock": 35,
+        "Image": "product_Images/24.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 25,
+      "fields": {
+        "product_name": "Aruba CX 6100 Switch Series",
+        "product_price": 10015.53,
+        "brand": "HPE",
+        "description": "HPE - Access Switch device for enterprise networks.",
+        "countInStock": 41,
+        "Image": "product_Images/25.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 26,
+      "fields": {
+        "product_name": "Aruba CX 8400 Switch Series",
+        "product_price": 7298.2,
+        "brand": "HPE",
+        "description": "HPE - Core Switch device for enterprise networks.",
+        "countInStock": 54,
+        "Image": "product_Images/26.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 27,
+      "fields": {
+        "product_name": "CloudEngine 16800",
+        "product_price": 15052.35,
+        "brand": "Huawei",
+        "description": "Huawei - Data Center Switch device for enterprise networks.",
+        "countInStock": 81,
+        "Image": "product_Images/27.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 28,
+      "fields": {
+        "product_name": "Networking N1548P",
+        "product_price": 1974.82,
+        "brand": "Dell EMC",
+        "description": "Dell EMC - Access Switch device for enterprise networks.",
+        "countInStock": 82,
+        "Image": "product_Images/28.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 29,
+      "fields": {
+        "product_name": "Networking Z9264F-ON",
+        "product_price": 20249.73,
+        "brand": "Dell EMC",
+        "description": "Dell EMC - Data Center Switch device for enterprise networks.",
+        "countInStock": 20,
+        "Image": "product_Images/29.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 30,
+      "fields": {
+        "product_name": "Summit X460-G2",
+        "product_price": 3125.88,
+        "brand": "Extreme Networks",
+        "description": "Extreme Networks - Access Switch device for enterprise networks.",
+        "countInStock": 11,
+        "Image": "product_Images/30.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 31,
+      "fields": {
+        "product_name": "Aironet 2800 Series Access Point",
+        "product_price": 7167.44,
+        "brand": "Cisco",
+        "description": "Cisco - Wireless AP device for enterprise networks.",
+        "countInStock": 34,
+        "Image": "product_Images/31.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 32,
+      "fields": {
+        "product_name": "Aironet 3800 Series Access Point",
+        "product_price": 1604.05,
+        "brand": "Cisco",
+        "description": "Cisco - Wireless AP device for enterprise networks.",
+        "countInStock": 83,
+        "Image": "product_Images/32.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 33,
+      "fields": {
+        "product_name": "Catalyst 9100AX Series Access Point",
+        "product_price": 12595.3,
+        "brand": "Cisco",
+        "description": "Cisco - Wireless AP device for enterprise networks.",
+        "countInStock": 73,
+        "Image": "product_Images/33.png",
+        "CreatedAt": "2025-06-26"
+      }
+    },
+    {
+      "model": "base.product",
+      "pk": 34,
+      "fields": {
+        "product_name": "Catalyst 9115AX Series Access Point",
+        "product_price": 5464.08,
+        "brand": "Cisco",
+        "description": "Cisco - Wireless AP device for enterprise networks.",
+        "countInStock": 99,
+        "Image": "product_Images/34.png",
+        "CreatedAt": "2025-06-26"
+      }
+    }
+  ]
+  
